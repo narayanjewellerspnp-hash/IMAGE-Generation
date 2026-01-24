@@ -1,0 +1,7 @@
+{
+  "name": "Jewelry Analysis Suite",
+  "description": "An AI-powered jewelry photography suite that analyzes product images and generates professional studio-quality shots.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
